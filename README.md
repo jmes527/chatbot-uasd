@@ -61,8 +61,3 @@ Puntos clave para recordar:
 • Técnica RAG: preparar el documento, buscar fragmentos relevantes, generar la respuesta.
 • Respuestas limitadas al Estatuto, con aviso cuando no hay información.
 • Publicado en Render y con el código en GitHub.
-Posibles preguntas del profesor:
-• ¿Por qué no se le pasa todo el PDF a la IA? Porque es muy largo; enviar solo los 5 fragmentos relevantes es más rápido, más barato y más preciso.
-• ¿Cómo evitas que invente respuestas? Con las instrucciones estrictas, la temperatura baja y el aviso de «no hay información» cuando la búsqueda no encuentra nada.
-• ¿Dónde guardas la clave de la API? En una variable de entorno, no en el código, y el archivo .env está excluido de GitHub.
-• ¿Qué mejorarías? Usar embeddings para una búsqueda semántica más inteligente y mostrar los artículos citados junto a cada respuesta.

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Consulta el Estatuto Orgánico de la UASD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div>
+      <h1>Estatuto Orgánico de la UASD</h1>
+      <p>Pregunta en lenguaje natural y recibe respuestas basadas en el documento oficial.</p>
+    </div>
+    <div class="acciones">
+      <button id="btn-sugerencias" class="secundario solo-movil" aria-expanded="false">Preguntas sugeridas</button>
+      <button id="btn-limpiar" class="secundario">Borrar historial</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside id="sugerencias" aria-label="Preguntas sugeridas"></aside>
+
+    <section class="chat">
+      <div id="mensajes" class="mensajes" aria-live="polite"></div>
+      <form id="form" class="entrada" autocomplete="off">
+        <input id="pregunta" type="text" maxlength="500" placeholder="Escribe tu pregunta sobre el Estatuto…" aria-label="Tu pregunta" required>
+        <button type="submit" id="btn-enviar">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

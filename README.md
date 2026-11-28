@@ -53,8 +53,8 @@ Manejo de errores y seguridad:
 • Se validan las preguntas (que no estén vacías ni pasen de 500 caracteres).
 • La clave de la API se guarda en una variable de entorno y nunca en el código ni en GitHub.
 • Los mensajes se muestran como texto plano para evitar inyección de código HTML.
-7. Resumen para la exposición
-Si hay que explicarlo en una sola frase: es un chatbot que primero busca en el Estatuto y después le pide a la inteligencia artificial que redacte la respuesta usando solo lo encontrado, para que no invente nada.
+7. Resumen 
+: es un chatbot que primero busca en el Estatuto y después le pide a la inteligencia artificial que redacte la respuesta usando solo lo encontrado, para que no invente nada.
 Puntos clave para recordar:
 • Interfaz web responsive con chat, preguntas sugeridas e historial.
 • Servidor Node.js + Express que protege la clave de la API.
